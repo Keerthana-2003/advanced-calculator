@@ -1,0 +1,6 @@
+# requirements.txt
+
+python-dotenv
+pandas
+pytest
+pytest-cov
